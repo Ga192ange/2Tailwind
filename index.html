@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Integrador - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100 font-sans transition-colors duration-300">
+
+    
+    <header class="bg-gray-200 dark:bg-gray-800 p-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold">Mi Portafolio</h1>
+        <div class="flex items-center gap-4">
+            <nav class="hidden sm:flex gap-4">
+                <a href="#inicio" class="hover:underline">Inicio</a>
+                <a href="#proyectos" class="hover:underline">Proyectos</a>
+                <a href="#contacto" class="hover:underline">Contacto</a>
+            </nav>
+            <button id="modo" aria-label="Cambiar modo oscuro"
+                class="bg-blue-500 text-white px-3 py-1 rounded hover:bg-blue-600">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    
+    <section id="inicio" class="p-8 text-center">
+        <h2 class="text-3xl sm:text-5xl font-bold mb-4">Hola, soy <span class="text-blue-500">Angelica Garcia</span></h2>
+        <p class="max-w-xl mx-auto mb-6">
+            Creo sitios paginas web. Diseño adaptable a cualquier dispositivo.
+        </p>
+        <a href="#contacto" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded">Contáctame</a>
+    </section>
+
+    
+    <section id="proyectos" class="p-8">
+        <h3 class="text-2xl font-bold mb-6 text-center">Mis Proyectos</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-gray-100 dark:bg-gray-800 rounded shadow p-4">
+                <img src="./img/Mercados.jpeg" alt="Proyecto 1" class="rounded mb-4">
+                <h4 class="font-bold mb-2">Campz 🌽🥑</h4>
+                <p class="text-sm">Página web sencilla para los campesinos, para que vendieran
+                sus productos de manera virtual sin ningún intermediario.</p>
+            </div>
+            <div class="bg-gray-100 dark:bg-gray-800 rounded shadow p-4">
+                <img src="./img/Webinst.jpeg" alt="Proyecto 2" class="rounded mb-4">
+                <h4 class="font-bold mb-2">Inst Sena 💬💡</h4>
+                <p class="text-sm">Página web para los aprendices del SENA, para que
+                compartan sus ideas y proyectos.</p>
+            </div>
+            <div class="bg-gray-100 dark:bg-gray-800 rounded shadow p-4">
+                <img src="./img/Astronomia.jpg" alt="Proyecto 3" class="rounded mb-4">
+                <h4 class="font-bold mb-2">Club de astronomía 🚀🌍</h4>
+                <p class="text-sm">Charlas para aprender, discutir y observar fenómenos astronómicos.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contacto" class="p-8 bg-gray-200 dark:bg-gray-800">
+        <h3 class="text-2xl font-bold mb-6 text-center">Contacto</h3>
+        <form class="max-w-lg mx-auto space-y-4">
+            <input type="text" placeholder="Nombre" aria-label="Nombre"
+                class="w-full border border-gray-300 dark:border-gray-700 rounded px-3 py-2">
+            <input type="email" placeholder="Correo electrónico" aria-label="Correo electrónico"
+                class="w-full border border-gray-300 dark:border-gray-700 rounded px-3 py-2">
+            <textarea placeholder="Mensaje" aria-label="Mensaje"
+                class="w-full border border-gray-300 dark:border-gray-700 rounded px-3 py-2"></textarea>
+            <button class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded">Enviar</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-300 dark:bg-gray-700 text-center p-4">
+        <p>Portafolio con Tailwind CSS</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('modo');
+        btn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+        });
+    </script>
+
+</body>
+
+</html>
