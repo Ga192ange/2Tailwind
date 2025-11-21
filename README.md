@@ -171,7 +171,9 @@ DB_PORT=
 
 ## 👥 Roles del Equipo
 **Líder:** configura proyecto base, estructura, CI, revisa PRs
+
 **Integrantes:** desarrollan una app independiente siguiendo requisitos
+
 **Todos:** pruebas, documentación, control de versiones
 
   
